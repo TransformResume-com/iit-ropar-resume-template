@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/iit-ropar-resume-template?ref=github)
 
-![IIT Ropar Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a1fc7c-c914-7577-aa8f-d54a30ba5285/1796199105588.webp)
+![IIT Ropar Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a1fc7c-c914-7577-aa8f-d54a30ba5285/1796199105588.webp)
 
 [Download the sample PDF](iit-ropar-resume-template.pdf)
 
